@@ -11,7 +11,7 @@
   "dependencies": {
     "@operationhub/shared": "0.1.0",
     "@react-native-async-storage/async-storage": "1.23.1",
-    "expo": "~52.0.47",
+    "expo": "~58.1.1",
     "expo-constants": "~17.0.8",
     "expo-image-picker": "~16.0.6",
     "expo-status-bar": "~2.0.1",
